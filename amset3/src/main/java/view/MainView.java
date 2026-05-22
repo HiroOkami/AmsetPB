@@ -10,6 +10,8 @@ import java.awt.CardLayout;
  *
  * @author c.perrat
  */
+
+// Test commit pb
 public class MainView extends javax.swing.JFrame {
     
     private SalarieView salarieView = new SalarieView();
